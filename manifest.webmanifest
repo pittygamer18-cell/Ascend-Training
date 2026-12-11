@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Ascend",
+  "short_name": "Ascend",
+  "description": "Calisthenics training game with daily directives, timed missions, penalties, ranks, routines and a camera form scanner.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a060b",
+  "theme_color": "#1a060b",
+  "categories": ["fitness", "health", "games"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
